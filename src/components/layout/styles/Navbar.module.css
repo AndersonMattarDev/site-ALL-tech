@@ -131,3 +131,5 @@
     display: block;
   }
 }
+
+.cta{background:#ffc400;color:#071426!important;font-weight:800;padding:.7rem 1rem;border-radius:999px;white-space:nowrap}.cta::after{display:none}

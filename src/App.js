@@ -8,6 +8,7 @@ import Footer from './components/layout/Footer';
 import Message from './pags/Message';
 import Artesanato from './pags/Lojas/Artesanato';
 import DeliciasCida from './pags/Lojas/DeliciasCida';
+import { FaWhatsapp } from 'react-icons/fa';
 
 function App() {
   return (
@@ -46,6 +47,9 @@ function App() {
         </Route>
       </Switch>
       <Footer />
+      <a className="whatsapp-float" href="https://wa.me/5532984240038?text=Ol%C3%A1%2C%20Anderson!%20Vi%20o%20site%20da%20AllTech%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento pelo WhatsApp">
+        <FaWhatsapp />
+      </a>
     </Router>
   );
 }

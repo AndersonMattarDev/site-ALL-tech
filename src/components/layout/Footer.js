@@ -6,17 +6,11 @@ function Footer() {
     <div className={styles.FooterWrapper}>
       <footer className={styles.Footer}>
       <ul>
-        <li>
-          <FaFacebook />
-        </li>
-        <li>
-          <FaInstagram />
-        </li>
-        <li>
-          <FaLinkedin />
-        </li>
+        <li><a href="https://www.facebook.com/profile.php?id=100088499396412" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FaFacebook /></a></li>
+        <li><a href="https://www.instagram.com/alltechsolutionsbrasil/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da AllTech"><FaInstagram /></a></li>
+        <li><a href="https://www.linkedin.com/in/anderson-moreno-mattar-05347b257/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><FaLinkedin /></a></li>
       </ul>
-      <p><span>Powered by AllTech-Anderson Mattar</span> &copy; 2023</p>
+      <p><span>Powered by AllTech-Anderson Mattar</span> &copy; {new Date().getFullYear()}</p>
     </footer>
     </div>
     

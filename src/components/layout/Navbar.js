@@ -28,6 +28,7 @@ function Navbar() {
                 <li className={styles.item}><Link to="/sobre" onClick={closeMenu}>Sobre</Link></li>
                 <li className={styles.item}><Link to="/contato" onClick={closeMenu}>Contato</Link></li>
                 <li className={styles.item}><Link to="/lojas" onClick={closeMenu}>Lojas</Link></li>
+                <li><a className={styles.cta} href="https://wa.me/5532984240038?text=Ol%C3%A1%2C%20Anderson!%20Vi%20o%20site%20da%20AllTech%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" onClick={closeMenu}>Pedir orçamento</a></li>
             </ul>
         </nav>
     )
